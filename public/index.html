@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COVID Dashboard</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    
+</head>
+<body>
+
+    <header>
+        <h1>🦠 COVID-19 Dashboard</h1>
+        <p>Global Statistics & Vaccination Tracker</p>
+    </header>
+
+    <section class="search-section">
+        <input
+            type="text"
+            id="countryInput"
+            placeholder="Enter country name..."
+        >
+
+        <button id="searchBtn">
+            Search
+        </button>
+    </section>
+
+    <section class="stats-container">
+
+        <div class="card">
+            <h3>Total Cases</h3>
+            <p id="cases">Loading...</p>
+        </div>
+
+        <div class="card">
+            <h3>Tests Conducted</h3>
+            <p id="tests">Loading...</p>
+        </div>
+
+        <div class="card">
+            <h3>Deaths</h3>
+            <p id="deaths">Loading...</p>
+        </div>
+
+        <div class="card">
+            <h3>Vaccinations</h3>
+            <p id="vaccinations">Coming Soon...</p>
+        </div>
+
+        <div class="card">
+    <h3>Active Cases</h3>
+    <p id="active">Loading...</p>
+</div>
+
+    </section>
+
+    <script src="/js/main.js"></script>
+
+
+
+    
+<video autoplay muted loop id="bg-video">
+    <source src="/videos/covid-bg.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+</body>
+
+</html>
